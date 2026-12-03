@@ -19,7 +19,7 @@ object ProjectConfiguration {
             const val description = "A Kotlin/Compose Multiplatform design system that allows you to easily create components and screens."
             const val group = "io.github.tweener"
             const val packageUrl = "https://github.com/Tweener/czan"
-            const val gitUrl = "github.com:Tweener/czan.git"
+            const val gitUrl = "github.com/Tweener/czan.git"
 
             object Developer {
                 const val id = "Tweener"

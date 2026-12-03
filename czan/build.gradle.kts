@@ -148,8 +148,8 @@ mavenPublishing {
         }
 
         scm {
-            connection = "scm:git:git://${ProjectConfiguration.Czan.Maven.gitUrl}"
-            developerConnection = "scm:git:ssh://${ProjectConfiguration.Czan.Maven.gitUrl}"
+            connection = "scm:git:https://${ProjectConfiguration.Czan.Maven.gitUrl}"
+            developerConnection = "scm:git:ssh://git@${ProjectConfiguration.Czan.Maven.gitUrl}"
             url = ProjectConfiguration.Czan.Maven.packageUrl
         }
     }
